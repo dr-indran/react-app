@@ -1,0 +1,31 @@
+/* Layout */
+.container {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  gap: 10px;
+}
+
+.row {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #fae0e0;
+  display: flex;
+  gap: 10px;
+}
+
+.middle-row {
+  flex: 2;
+}
+.top-row {
+  flex: 0 0 60px; /* Do not grow or shrink, height = 60px */
+  background-color: rgb(249, 233, 244);
+  border: 1px solid #333;
+  color: #333;
+}
+
+.col {
+  flex: 1;
+  border: 1px solid #d0f5fa;
+  padding: 10px;
+}
